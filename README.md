@@ -25,7 +25,7 @@ The project focuses on deploying and managing an Active Directory environment us
 
 | Assignment | Description | Status |
 |---|---|---|
-| 01 | Domain Controller Setup | In Progress |
+| 01 | Domain Controller Setup | Completed |
 | 02 | DNS Configuration | Pending |
 | 03 | Domain Join | Pending |
 | 04 | Organizational Units | Pending |
