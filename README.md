@@ -10,7 +10,7 @@ The project focuses on deploying and managing an Active Directory environment us
 
 ## Tools and Technologies Used
 
-- VMware Workstation
+- VMware Workstation Pro
 - Active Directory Domain Services (AD DS)
 - DNS
 - Group Policy Management
